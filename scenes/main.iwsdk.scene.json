@@ -1,0 +1,14 @@
+{
+  "version": "iwsdk.scene.v1",
+  "units": "meters",
+  "components": {},
+  "environment": {
+    "toneMapping": "none",
+    "shadows": false
+  },
+  "resources": {},
+  "nodes": [],
+  "authoring": {
+    "views": []
+  }
+}
