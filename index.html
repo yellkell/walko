@@ -3,28 +3,35 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23f2624f'/><circle cx='16' cy='16' r='6' fill='%23ffc62e'/></svg>" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23e0962c'/><circle cx='16' cy='16' r='13' fill='%23d8432f'/><circle cx='16' cy='16' r='9' fill='%23fff1d6'/><circle cx='16' cy='16' r='5' fill='%23d8432f'/></svg>" />
     <title>Walko</title>
-    <script type="module" crossorigin src="./assets/index-C_IcK5ds.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B1pkVI1P.css">
+    <meta name="description" content="Climb to the summit on your own two feet and save the island. A walking adventure in WebXR that fits a 2 metre room." />
+    <meta property="og:title" content="Walko" />
+    <meta property="og:description" content="Climb to the summit on your own two feet and save the island. A walking adventure in WebXR that fits a 2 metre room." />
+    <meta property="og:image" content="https://yellkell.github.io/walko/title/card.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="./assets/index-DKTBxlee.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D0Igpt9s.css">
   </head>
   <body>
     <div id="scene-container"></div>
     <main id="title">
-      <h1>Walko</h1>
-      <p>Climb to the summit on your own two feet, and warm the frozen giant with your fire. The trail folds to fit your room.</p>
-      <div class="actions">
-        <button id="enter-vr" disabled>Enter VR</button>
-        <button id="play-flat" class="quiet" disabled>Play in this window</button>
+      <h1><img src="./title/walko.webp" width="1500" height="509" alt="Walko" /></h1>
+      <div class="card">
+        <p id="tag">Climb to the summit on your own two feet and save the island.</p>
+        <div class="actions">
+          <button id="enter-vr" disabled>Enter VR</button>
+          <button id="play-flat" class="quiet" disabled>Play in this window</button>
+        </div>
+        <p id="note">Stand in the middle of a 2 m x 2 m space, facing a wall, then recenter.</p>
+        <dl>
+          <div><dt>Walk</dt><dd>Follow the golden arrow</dd></div>
+          <div><dt>Light your fire</dt><dd>Hold the trigger or make a fist</dd></div>
+          <div><dt>Throw it</dt><dd>Punch and let go</dd></div>
+          <div><dt>Call it back</dt><dd>Hold again</dd></div>
+        </dl>
+        <p class="keys">In this window: step with WASD, look with the mouse, throw with a mouse button and hold it to pull.</p>
       </div>
-      <p id="note">VR needs a clear space about 2 metres square. Stand in the middle, facing along one wall, then start. Click a thumbstick to line up again.</p>
-      <dl>
-        <div><dt>Walk</dt><dd>Follow the golden arrow</dd></div>
-        <div><dt>Hold trigger, or make a fist</dt><dd>Light your fire</dd></div>
-        <div><dt>Punch, let go</dt><dd>Throw it</dd></div>
-        <div><dt>Hold again</dt><dd>Call it back, or pull its chain</dd></div>
-      </dl>
-      <p class="keys">In this window: step with WASD, look with the mouse, throw with either mouse button and hold it to pull.</p>
     </main>
     <div id="aim" hidden></div>
   </body>
